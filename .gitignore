@@ -1,0 +1,9 @@
+venv/
+data/raw/
+data/subset/
+mlflow.db
+mlruns/
+kaggle.json
+__pycache__/
+*.pyc
+models/*.pt

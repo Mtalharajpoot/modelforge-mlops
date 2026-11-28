@@ -1,0 +1,15 @@
+seed: 42
+classes:
+- metal
+- paper
+- plastic
+split_ratios:
+  train: 0.7
+  val: 0.15
+  test: 0.15
+near_dup_threshold: 4
+images_per_class_requested: 200
+dataset_url: https://www.kaggle.com/datasets/asdasdasasdas/garbage-classification
+dataset_license: FILL_FROM_KAGGLE_PAGE
+dataset_fingerprint_sha256: 12cde2220c0ce9895e9ded173ba60b47d34cf22880b254983b068c719eef63ef
+total_images: 600

@@ -1,0 +1,27 @@
+{
+  "version": "v1.0.0",
+  "best_epoch": 2,
+  "validation_accuracy": 0.8555555555555555,
+  "validation_macro_f1": 0.8542008383451796,
+  "validation_loss": 0.3773640341228909,
+  "per_class": {
+    "metal": {
+      "precision": 0.8275862068965517,
+      "recall": 0.8,
+      "f1": 0.8135593220338984
+    },
+    "paper": {
+      "precision": 0.90625,
+      "recall": 0.9666666666666667,
+      "f1": 0.9354838709677419
+    },
+    "plastic": {
+      "precision": 0.8275862068965517,
+      "recall": 0.8,
+      "f1": 0.8135593220338984
+    }
+  },
+  "cpu_latency_ms": 11.620653323673954,
+  "checkpoint_size_mb": 6.215935,
+  "mlflow_run_id": "28459a3b40f440d191f2283ccb2ba765"
+}
