@@ -1,0 +1,28 @@
+{
+  "decision": "REJECT",
+  "status": "rejected",
+  "reasons": [
+    "validation accuracy tie (no improvement)"
+  ],
+  "accuracy_gain": 0.0,
+  "macro_f1_change": 0.0013547172103760552,
+  "thresholds": {
+    "min_accuracy_gain": 0.005,
+    "max_macro_f1_drop": 0.01
+  },
+  "champion_version": "v1.0.0",
+  "candidate_version": "v1.1.0",
+  "champion_validation_accuracy": 0.8555555555555555,
+  "candidate_validation_accuracy": 0.8555555555555555,
+  "champion_validation_macro_f1": 0.8542008383451796,
+  "candidate_validation_macro_f1": 0.8555555555555556,
+  "checks": {
+    "checkpoint_loads": true,
+    "class_map_match": true,
+    "dataset_match": true,
+    "split_match": true,
+    "smoke_test_passed": true
+  },
+  "mlflow_run_id": "773b712a93a9448f8088833e3401457e",
+  "synthetic": false
+}

@@ -1,0 +1,7 @@
+{
+  "version": "v1.0.0",
+  "validation_accuracy": 0.8555555555555555,
+  "validation_macro_f1": 0.8542008383451796,
+  "cpu_latency_ms": 12.31775333872065,
+  "mlflow_run_id": "28459a3b40f440d191f2283ccb2ba765"
+}
