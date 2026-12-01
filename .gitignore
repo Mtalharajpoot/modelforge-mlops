@@ -7,3 +7,4 @@ kaggle.json
 __pycache__/
 *.pyc
 models/*.pt
+candidate_bundle/

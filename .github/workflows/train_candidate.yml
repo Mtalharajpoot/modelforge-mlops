@@ -1,0 +1,63 @@
+name: Train Candidate
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+
+      - name: Install dependencies (CPU)
+        run: |
+          pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install kaggle
+
+      - name: Run unit tests
+        run: python -m pytest tests -q
+
+      - name: Download dataset from Kaggle
+        run: python scripts/fetch_kaggle_data.py
+
+      - name: Rebuild subset and splits
+        run: |
+          cp configs/config.yaml "$RUNNER_TEMP/expected_config.yaml"
+          python scripts/make_subset.py
+          python scripts/prepare_data.py
+
+      - name: Verify dataset fingerprint
+        run: python scripts/verify_dataset.py "$RUNNER_TEMP/expected_config.yaml"
+
+      - name: Fetch and verify champion
+        run: python scripts/fetch_champion.py
+
+      - name: Train challenger from champion
+        run: |
+          mkdir -p outputs models
+          python scripts/train_challenger.py
+
+      - name: Promotion gate
+        run: python scripts/run_candidate.py
+
+      - name: Build candidate bundle
+        if: always()
+        run: python scripts/build_bundle.py
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: candidate_bundle
+          path: candidate_bundle/
+          if-no-files-found: warn
