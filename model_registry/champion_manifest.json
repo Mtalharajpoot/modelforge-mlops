@@ -13,6 +13,6 @@
   "dataset_fingerprint": "12cde2220c0ce9895e9ded173ba60b47d34cf22880b254983b068c719eef63ef",
   "mlflow_run_id": "28459a3b40f440d191f2283ccb2ba765",
   "local_path": "models/champion_v1.pt",
-  "model_url": "TO_BE_SET_AFTER_GITHUB_RELEASE",
+  "model_url": "https://github.com/Mtalharajpoot/modelforge-mlops/releases/download/v1.0.0/champion_v1.pt",
   "sha256": "c863120f4ef69ccf9741038327fbb41d569b832f04cb0c03946b8cf427bbe03f"
 }

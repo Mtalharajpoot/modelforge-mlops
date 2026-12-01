@@ -1,0 +1,59 @@
+{
+  "champion": {
+    "version": "v1.0.0",
+    "validation_accuracy": 0.8555555555555555,
+    "validation_macro_f1": 0.8542008383451796,
+    "cpu_latency_ms": 12.31775333872065,
+    "mlflow_run_id": "28459a3b40f440d191f2283ccb2ba765"
+  },
+  "challenger": {
+    "version": "v1.1.0",
+    "best_epoch": 2,
+    "validation_accuracy": 0.8555555555555555,
+    "validation_macro_f1": 0.8555555555555556,
+    "validation_loss": 0.36280227700869244,
+    "per_class": {
+      "metal": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8
+      },
+      "paper": {
+        "precision": 0.9333333333333333,
+        "recall": 0.9333333333333333,
+        "f1": 0.9333333333333333
+      },
+      "plastic": {
+        "precision": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1": 0.8333333333333334
+      }
+    },
+    "confusion_matrix": [
+      [
+        24,
+        1,
+        5
+      ],
+      [
+        2,
+        28,
+        0
+      ],
+      [
+        4,
+        1,
+        25
+      ]
+    ],
+    "cpu_latency_ms": 16.113010002300143,
+    "checkpoint_size_mb": 6.215627,
+    "trainable_params": 650371,
+    "epochs": 2,
+    "parent_champion_version": "v1.0.0",
+    "parent_checkpoint_sha256": "c863120f4ef69ccf9741038327fbb41d569b832f04cb0c03946b8cf427bbe03f",
+    "mlflow_run_id": "773b712a93a9448f8088833e3401457e"
+  },
+  "accuracy_gain": 0.0,
+  "macro_f1_change": 0.0013547172103760552
+}
