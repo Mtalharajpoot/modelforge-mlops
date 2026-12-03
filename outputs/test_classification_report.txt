@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+       metal      0.926     0.833     0.877        30
+       paper      0.903     0.933     0.918        30
+     plastic      0.844     0.900     0.871        30
+
+    accuracy                          0.889        90
+   macro avg      0.891     0.889     0.889        90
+weighted avg      0.891     0.889     0.889        90

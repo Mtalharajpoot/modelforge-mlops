@@ -1,0 +1,15 @@
+path,actual,predicted,confidence,correct
+data/subset/plastic/plastic461.jpg,plastic,metal,0.4863,False
+data/subset/plastic/plastic144.jpg,plastic,plastic,0.4897,True
+data/subset/paper/paper585.jpg,paper,paper,0.5302,True
+data/subset/paper/paper588.jpg,paper,metal,0.5467,False
+data/subset/plastic/plastic168.jpg,plastic,plastic,0.5876,True
+data/subset/plastic/plastic229.jpg,plastic,plastic,0.5898,True
+data/subset/paper/paper387.jpg,paper,plastic,0.5937,False
+data/subset/metal/metal285.jpg,metal,plastic,0.5979,False
+data/subset/metal/metal262.jpg,metal,paper,0.6426,False
+data/subset/metal/metal408.jpg,metal,plastic,0.6799,False
+data/subset/metal/metal384.jpg,metal,plastic,0.7069,False
+data/subset/plastic/plastic165.jpg,plastic,paper,0.7521,False
+data/subset/plastic/plastic455.jpg,plastic,paper,0.7684,False
+data/subset/metal/metal230.jpg,metal,plastic,0.9505,False
