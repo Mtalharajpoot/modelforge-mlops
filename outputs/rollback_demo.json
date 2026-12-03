@@ -1,0 +1,25 @@
+{
+  "note": "DRILL ONLY. The v1.1.0 candidate was REJECTED by the promotion gate and was never promoted or released. It was used here only to demonstrate the rollback procedure.",
+  "steps": [
+    {
+      "step": "1. Before drill (approved champion)",
+      "active_version": "v1.0.0",
+      "checkpoint_sha256": "c863120f4ef69ccf9741038327fbb41d569b832f04cb0c03946b8cf427bbe03f"
+    },
+    {
+      "step": "2. DRILL (manifest points to REJECTED candidate)",
+      "active_version": "v1.1.0-DRILL",
+      "checkpoint_sha256": "e0872ca30275143046378392a3bd465322c536574ebc67ef71022f26b99651b5"
+    },
+    {
+      "step": "3. After rollback (manifest restored)",
+      "active_version": "v1.0.0",
+      "checkpoint_sha256": "c863120f4ef69ccf9741038327fbb41d569b832f04cb0c03946b8cf427bbe03f"
+    },
+    {
+      "step": "4. Checksum mismatch test",
+      "result": "Refused safely: Checkpoint checksum mismatch: model file is not the approved one."
+    }
+  ],
+  "final_active_version": "v1.0.0"
+}
