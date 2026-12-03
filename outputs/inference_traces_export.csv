@@ -1,0 +1,16 @@
+request_id,status,actual,predicted,confidence,latency_ms,error
+ff3491a1b204be3e,OK,metal,metal,0.9962,120.35,
+dd6b44280b3f0480,OK,metal,metal,0.6581,48.49,
+0a87299066ebc0b2,OK,metal,metal,0.9987,47.4,
+17a57deae02dfa26,OK,metal,metal,0.7186,15.19,
+3a43c3ca2559710c,OK,paper,paper,0.968,37.22,
+5d1799d8bd5cbc76,OK,paper,paper,0.8345,37.06,
+5b87770c7eaa97ea,OK,paper,paper,0.94,38.42,
+23a180b742476795,OK,paper,paper,0.9803,43.1,
+00e0bbcc0a75007f,OK,plastic,plastic,0.9993,15.93,
+6baac8c58f3c8f9a,OK,plastic,plastic,0.9932,13.23,
+630e0de1fe0eea7e,OK,plastic,plastic,0.9728,47.33,
+cb1e8246f2413ce6,OK,plastic,plastic,0.4897,57.1,
+-,ERROR,-,-,,,The file could not be read as an image.
+-,ERROR,-,-,,,Unsupported file type. Please upload a JPG or PNG image.
+-,ERROR,-,-,,,The uploaded file is empty.
