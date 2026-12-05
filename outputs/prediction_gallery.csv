@@ -1,0 +1,16 @@
+n,file,actual,predicted,confidence,latency_ms,correct
+1,metal114.jpg,metal,metal,0.9962,118.51,True
+2,metal116.jpg,metal,metal,0.6581,14.2,True
+3,metal127.jpg,metal,metal,0.9987,11.47,True
+4,metal134.jpg,metal,metal,0.7186,15.09,True
+5,metal137.jpg,metal,metal,0.9903,11.32,True
+6,paper106.jpg,paper,paper,0.968,11.12,True
+7,paper111.jpg,paper,paper,0.8345,23.06,True
+8,paper118.jpg,paper,paper,0.94,11.76,True
+9,paper119.jpg,paper,paper,0.9803,16.29,True
+10,paper137.jpg,paper,paper,0.9548,11.28,True
+11,plastic100.jpg,plastic,plastic,0.9993,17.33,True
+12,plastic116.jpg,plastic,plastic,0.9932,13.91,True
+13,plastic142.jpg,plastic,plastic,0.9728,19.1,True
+14,plastic144.jpg,plastic,plastic,0.4897,21.91,True
+15,plastic165.jpg,plastic,paper,0.7521,13.98,False
