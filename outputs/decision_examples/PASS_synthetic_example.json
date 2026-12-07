@@ -1,0 +1,26 @@
+{
+  "decision": "PROMOTE",
+  "status": "promoted",
+  "reasons": [
+    "accuracy gain and macro-F1 guardrail passed; all checks passed"
+  ],
+  "accuracy_gain": 0.020000000000000018,
+  "macro_f1_change": 0.0,
+  "thresholds": {
+    "min_accuracy_gain": 0.005,
+    "max_macro_f1_drop": 0.01
+  },
+  "synthetic": true,
+  "note": "SYNTHETIC EXAMPLE FOR DEMONSTRATION ONLY. These metrics are made up to show the PASS path of the promotion gate. They are NOT real training results and no model was promoted.",
+  "champion_validation_accuracy": 0.82,
+  "candidate_validation_accuracy": 0.84,
+  "champion_validation_macro_f1": 0.82,
+  "candidate_validation_macro_f1": 0.82,
+  "checks": {
+    "class_map_match": true,
+    "dataset_match": true,
+    "split_match": true,
+    "checkpoint_loads": true,
+    "smoke_test_passed": true
+  }
+}
